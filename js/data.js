@@ -43,21 +43,21 @@ const aboutText =
 // Career timeline: oldest first. Exactly 3 stations fit the curvy line.
 const timeline = [
   {
-    years: "2019 – 2022",
+    years: "2018 – 2021",
     role: "Software Developer (Scholarship)",
     place: "HCI Lab · FORTH",
     description:
       "Where it all started: building Angular features for 3D/VR museum exhibitions.",
   },
   {
-    years: "2022 – 2024",
+    years: "2021 – 2025",
     role: "Research & Teaching Assistant",
     place: "HCI Lab · FORTH",
     description:
       "Turned dance into data, and taught 200+ students along the way.",
   },
   {
-    years: "2024 – 2026",
+    years: "2025 – 2026",
     role: "Software Engineer (Frontend & UI/UX)",
     place: "HCI Lab · FORTH",
     description: "Got 10,000+ people dancing, with a screen and some code.",
